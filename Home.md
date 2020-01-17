@@ -8,6 +8,6 @@
 
 4) PDF, DOC, HTML generation by query result in repository layer as TemplateRepository implementation
 
-5) enable heterogeneous queries and read balancing across clusters of different in type databases at the repository level
+5) enable heterogeneous queries and read balancing across clusters of different in type databases at the repository layer
 
 6) enabling SQL algebra calculations for query execution at the cache layer
