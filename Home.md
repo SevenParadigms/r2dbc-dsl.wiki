@@ -4,7 +4,7 @@
 
 2) dynamic interface generation throw schema, also using `application.propeties` and FormRepository implementation
 
-3) enable on schema based model saving with automatic validation on all fields values by schema
+3) enable on schema based model saving with automatic validation on all fields values by any schema format
 
 4) PDF, DOC, HTML generation by query result in repository layer as TemplateRepository implementation
 
