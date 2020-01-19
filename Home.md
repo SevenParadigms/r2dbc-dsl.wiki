@@ -1,8 +1,8 @@
 ### Road map:
 
-1) optimistic locking throw `application.propeties` where value of some variable is the sync column name
+1) optimistic locking throw `application.properties` where value of some variable is the sync column name
 
-2) dynamic interface generation throw schema, also using `application.propeties` and FormRepository implementation
+2) dynamic interface generation throw schema, also using `application.properties` and FormRepository implementation
 
 3) enable on schema based model saving with automatic validation on all fields values by any schema format
 
