@@ -6,7 +6,7 @@
 
 3) enable on schema based model saving with automatic validation on all fields values by any schema format
 
-4) PDF, DOC, HTML generation by query result in repository layer as TemplateRepository implementation
+4) PDF, DOC, HTML generation by query result in repository layer as ReportRepository implementation
 
 5) enable heterogeneous queries and read balancing across clusters of different in type databases at the repository layer
 
