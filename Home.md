@@ -4,7 +4,7 @@
 
 2) dynamic interface generation throw schema with any format, also using `application.properties` and FormRepository implementation
 
-3) enable on schema based model saving with automatic validation on all fields values by any schema format
+3) enable on schema based model saving with automatic validation on all fields values by any schema and integration to Spring Security with ABAC Rules Policy 
 
 4) PDF, DOC, HTML generation by query result in repository layer as ReportRepository implementation
 
