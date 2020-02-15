@@ -1,5 +1,7 @@
 ### Road map:
 
+0) adding Reactive FlyWay throw `application.properties`
+
 1) optimistic locking throw `application.properties` where value of some variable is the sync column name
 
 2) dynamic interface generation throw schema with any format, also using `application.properties` and FormRepository implementation
